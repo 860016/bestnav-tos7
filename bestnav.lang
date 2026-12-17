@@ -1,0 +1,186 @@
+# BestNav — TOS 7 multilingual file
+# 26 language sections (TOS 7.0 needs the first 14; TOS 7.1+ reads all 26).
+# Untranslated sections are filled with English text as allowed by the spec.
+# UTF-8 without BOM, LF line endings.
+
+[zh-cn]
+name = "BestNav 导航仪表盘"
+auth = "鲸鱼信息技术工作室"
+descript = "把浏览器首页变成智能控制台。BestNav 是一款私有化部署的 NAS 导航仪表盘，提供七套界面模板、智能书签分组、系统与服务健康监控、网络流量统计、聚合搜索与效率工具箱。数据 100% 本地存储，不上传云端。本应用需要 TOS 应用中心安装并启用 DockerEngine。"
+release_note = "2.5.0 首发：新增第七套「极简薄雾」模板、3100+ 图标匹配、配置实时同步与登录留存；优化首屏加载与主题切换；修复内网测速、设置窗层级与数据一致性。"
+important = "首次安装需从 TOS 应用中心安装并启用 DockerEngine。默认访问端口 10788，数据保存在 /Volume1/DockerAppData/bestnav/data。硬件 SMART 监控与 Docker 容器管理在本版本不可用。"
+
+[zh-hk]
+name = "BestNav 導航儀表板"
+auth = "鯨魚資訊技術工作室"
+descript = "把瀏覽器首頁變成智能控制台。BestNav 是一款私有化部署的 NAS 導航儀表板，提供七套介面範本、智能書籤分組、系統與服務健康監控、網絡流量統計、聚合搜尋与效率工具箱。資料 100% 本機儲存，不上傳雲端。本應用需要 TOS 应用中心安裝並啟用 DockerEngine。"
+release_note = "2.5.0 首發：新增第七套「極簡薄霧」範本、3100+ 圖示匹配、設定即時同步與登入留存；優化首屏載入與主題切換。"
+important = "首次安裝需從 TOS 应用中心安裝並啟用 DockerEngine。預設存取埠 10788，資料保存在 /Volume1/DockerAppData/bestnav/data。"
+
+[en-us]
+name = "BestNav Dashboard"
+auth = "Whale Studio"
+descript = "Turn your browser homepage into a smart control room. BestNav is a self-hosted NAS dashboard with seven UI templates, smart bookmark groups, system and service health monitoring, network traffic stats, aggregate search and a productivity toolbox. Your data stays 100% local and is never uploaded. Requires DockerEngine installed and enabled from the TOS App Center."
+release_note = "2.5.0 initial release: adds the seventh Minimal Mist template, 3,100+ matched icons, live config sync and sign-in retention; faster first paint and smoother themes."
+important = "Install and enable DockerEngine from the TOS App Center first. Default port is 10788; data is stored in /Volume1/DockerAppData/bestnav/data. Hardware SMART monitoring and Docker container management are not available in this build."
+
+[ko-kr]
+name = "BestNav 대시보드"
+auth = "Whale Studio"
+descript = "브라우저 홈페이지를 스마트 컨트롤 룸으로 바꿉니다. BestNav는 7가지 UI 템플릿, 스마트 북마크 그룹, 시스템 및 서비스 상태 모니터링, 네트워크 트래픽 통계, 통합 검색과 생산성 도구 상자를 제공하는 자체 호스팅 NAS 대시보드입니다. 데이터는 100% 로컬에 저장되며 업로드되지 않습니다. TOS 앱 센터에서 DockerEngine을 설치하고 활성화해야 합니다."
+release_note = "2.5.0 첫 릴리스: 일곱 번째 Minimal Mist 템플릿, 3,100개 이상의 아이콘, 실시간 설정 동기화 및 로그인 유지를 추가했습니다."
+important = "먼저 TOS 앱 센터에서 DockerEngine을 설치하고 활성화하세요. 기본 포트는 10788이며 데이터는 /Volume1/DockerAppData/bestnav/data에 저장됩니다."
+
+[ja-jp]
+name = "BestNav ダッシュボード"
+auth = "Whale Studio"
+descript = "ブラウザのホームページをスマートなコントロールルームに。BestNav は7つのUIテンプレート、スマートブックマークグループ、システムとサービスのヘルス監視、ネットワークトラフィック統計、統合検索と生産性ツールボックスを備えたセルフホスト型NASダッシュボードです。データは100%ローカルに保存され、アップロードされません。TOSアプリセンターでDockerEngineをインストールして有効化する必要があります。"
+release_note = "2.5.0初回リリース：7番目のMinimal Mistテンプレート、3,100以上のアイコン、リアルタイム設定同期とログイン保持を追加。"
+important = "まずTOSアプリセンターでDockerEngineをインストールして有効化してください。デフォルトポートは10788、データは/Volume1/DockerAppData/bestnav/dataに保存されます。"
+
+[de-de]
+name = "BestNav Dashboard"
+auth = "Whale Studio"
+descript = "Verwandeln Sie Ihre Browser-Startseite in eine intelligente Schaltzentrale. BestNav ist ein selbst gehostetes NAS-Dashboard mit sieben UI-Vorlagen, intelligenten Lesezeichengruppen, System- und Dienstüberwachung, Netzwerkverkehrsstatistik, aggregierter Suche und einer Produktivitäts-Toolbox. Ihre Daten bleiben zu 100 % lokal und werden nie hochgeladen. Erfordert DockerEngine aus dem TOS App Center."
+release_note = "2.5.0 Erstveröffentlichung: siebte Minimal-Mist-Vorlage, über 3.100 passende Symbole, Live-Konfigurationssynchronisierung und Anmeldepersistenz."
+important = "Installieren und aktivieren Sie zuerst DockerEngine im TOS App Center. Standardport ist 10788; Daten werden in /Volume1/DockerAppData/bestnav/data gespeichert."
+
+[fr-fr]
+name = "BestNav Tableau de bord"
+auth = "Whale Studio"
+descript = "Transformez votre page d'accueil en centre de contrôle intelligent. BestNav est un tableau de bord NAS auto-hébergé avec sept modèles d'interface, des groupes de favoris intelligents, la surveillance de l'état du système et des services, les statistiques de trafic réseau, la recherche agrégée et une boîte à outils de productivité. Vos données restent à 100 % locales et ne sont jamais téléversées. Nécessite DockerEngine installé et activé depuis le TOS App Center."
+release_note = "2.5.0 Première version : septième modèle Minimal Mist, plus de 3 100 icônes, synchronisation de la configuration en direct et persistance de la connexion."
+important = "Installez et activez d'abord DockerEngine depuis le TOS App Center. Port par défaut 10788 ; données stockées dans /Volume1/DockerAppData/bestnav/data."
+
+[it-it]
+name = "BestNav Dashboard"
+auth = "Whale Studio"
+descript = "Trasforma la tua home page in una centrale di controllo intelligente. BestNav è una dashboard NAS auto-ospitata con sette modelli di interfaccia, gruppi di preferiti intelligenti, monitoraggio dello stato di sistema e servizi, statistiche del traffico di rete, ricerca aggregata e una toolbox di produttività. I tuoi dati restano al 100% locali e non vengono mai caricati. Richiede DockerEngine installato e abilitato dal TOS App Center."
+release_note = "2.5.0 Prima versione: settimo modello Minimal Mist, oltre 3.100 icone, sincronizzazione della configurazione in tempo reale e persistenza dell'accesso."
+important = "Installa e abilita prima DockerEngine dal TOS App Center. Porta predefinita 10788; i dati sono salvati in /Volume1/DockerAppData/bestnav/data."
+
+[es-es]
+name = "BestNav Panel"
+auth = "Whale Studio"
+descript = "Convierte tu página de inicio en una central de control inteligente. BestNav es un panel NAS autoalojado con siete plantillas de interfaz, grupos de marcadores inteligentes, supervisión del estado del sistema y los servicios, estadísticas de tráfico de red, búsqueda agregada y un cuadro de herramientas de productividad. Tus datos permanecen 100 % locales y nunca se suben. Requiere DockerEngine instalado y activado desde el TOS App Center."
+release_note = "2.5.0 Primera versión: séptima plantilla Minimal Mist, más de 3.100 iconos, sincronización de configuración en vivo y persistencia de inicio de sesión."
+important = "Instala y activa primero DockerEngine desde el TOS App Center. Puerto predeterminado 10788; los datos se guardan en /Volume1/DockerAppData/bestnav/data."
+
+[hu-hu]
+name = "BestNav Irányítópult"
+auth = "Whale Studio"
+descript = "Turn your browser homepage into a smart control room. BestNav is a self-hosted NAS dashboard with seven UI templates, smart bookmark groups, system and service health monitoring, network traffic stats, aggregate search and a productivity toolbox. Your data stays 100% local and is never uploaded. Requires DockerEngine installed and enabled from the TOS App Center."
+release_note = "2.5.0 initial release: adds the seventh Minimal Mist template, 3,100+ matched icons, live config sync and sign-in retention."
+important = "Install and enable DockerEngine from the TOS App Center first. Default port is 10788; data is stored in /Volume1/DockerAppData/bestnav/data."
+
+[pl-pl]
+name = "BestNav Dashboard"
+auth = "Whale Studio"
+descript = "Turn your browser homepage into a smart control room. BestNav is a self-hosted NAS dashboard with seven UI templates, smart bookmark groups, system and service health monitoring, network traffic stats, aggregate search and a productivity toolbox. Your data stays 100% local and is never uploaded. Requires DockerEngine installed and enabled from the TOS App Center."
+release_note = "2.5.0 initial release: adds the seventh Minimal Mist template, 3,100+ matched icons, live config sync and sign-in retention."
+important = "Install and enable DockerEngine from the TOS App Center first. Default port is 10788; data is stored in /Volume1/DockerAppData/bestnav/data."
+
+[tr-tr]
+name = "BestNav Paneli"
+auth = "Whale Studio"
+descript = "Tarayıcı ana sayfanızı akıllı bir kontrol odasına dönüştürün. BestNav; yedi arayüz şablonu, akıllı yer imi grupları, sistem ve servis sağlığı izleme, ağ trafiği istatistikleri, birleşik arama ve üretkenlik araç kutusu sunan kendi kendine barındırılan bir NAS panelidir. Verileriniz %100 yerel kalır ve asla yüklenmez. TOS App Center'dan DockerEngine kurulup etkinleştirilmesini gerektirir."
+release_note = "2.5.0 ilk sürüm: yedinci Minimal Mist şablonu, 3.100'den fazla simge, canlı yapılandırma senkronizasyonu ve oturum açma kalıcılığı eklendi."
+important = "Önce TOS App Center'dan DockerEngine'i kurun ve etkinleştirin. Varsayılan port 10788; veriler /Volume1/DockerAppData/bestnav/data konumunda saklanır."
+
+[ru-ru]
+name = "BestNav Панель"
+auth = "Whale Studio"
+descript = "Превратите домашнюю страницу браузера в умный центр управления. BestNav — это локальная панель NAS с семью шаблонами интерфейса, умными группами закладок, мониторингом состояния системы и служб, статистикой сетевого трафика, агрегированным поиском и набором инструментов продуктивности. Ваши данные остаются на 100 % локально и никогда не загружаются в облако. Требует DockerEngine, установленный и включённый из TOS App Center."
+release_note = "2.5.0 Первый выпуск: седьмой шаблон Minimal Mist, более 3 100 иконок, синхронизация настроек в реальном времени и сохранение входа."
+important = "Сначала установите и включите DockerEngine из TOS App Center. Порт по умолчанию 10788; данные хранятся в /Volume1/DockerAppData/bestnav/data."
+
+[pt-pt]
+name = "BestNav Painel"
+auth = "Whale Studio"
+descript = "Transforme a sua página inicial numa central de controlo inteligente. O BestNav é um painel NAS autoalojado com sete modelos de interface, grupos de marcadores inteligentes, monitorização do estado do sistema e dos serviços, estatísticas de tráfego de rede, pesquisa agregada e uma caixa de ferramentas de produtividade. Os seus dados permanecem 100% locais e nunca são carregados. Requer o DockerEngine instalado e ativado a partir do TOS App Center."
+release_note = "2.5.0 Primeira versão: sétimo modelo Minimal Mist, mais de 3.100 ícones, sincronização de configuração em direto e persistência de sessão."
+important = "Instale e ative primeiro o DockerEngine no TOS App Center. Porta predefinida 10788; os dados são guardados em /Volume1/DockerAppData/bestnav/data."
+
+[cs-cz]
+name = "BestNav Dashboard"
+auth = "Whale Studio"
+descript = "Turn your browser homepage into a smart control room. BestNav is a self-hosted NAS dashboard with seven UI templates, smart bookmark groups, system and service health monitoring, network traffic stats, aggregate search and a productivity toolbox. Your data stays 100% local and is never uploaded. Requires DockerEngine installed and enabled from the TOS App Center."
+release_note = "2.5.0 initial release: adds the seventh Minimal Mist template, 3,100+ matched icons, live config sync and sign-in retention."
+important = "Install and enable DockerEngine from the TOS App Center first. Default port is 10788; data is stored in /Volume1/DockerAppData/bestnav/data."
+
+[da-dk]
+name = "BestNav Dashboard"
+auth = "Whale Studio"
+descript = "Turn your browser homepage into a smart control room. BestNav is a self-hosted NAS dashboard with seven UI templates, smart bookmark groups, system and service health monitoring, network traffic stats, aggregate search and a productivity toolbox. Your data stays 100% local and is never uploaded. Requires DockerEngine installed and enabled from the TOS App Center."
+release_note = "2.5.0 initial release: adds the seventh Minimal Mist template, 3,100+ matched icons, live config sync and sign-in retention."
+important = "Install and enable DockerEngine from the TOS App Center first. Default port is 10788; data is stored in /Volume1/DockerAppData/bestnav/data."
+
+[nl-nl]
+name = "BestNav Dashboard"
+auth = "Whale Studio"
+descript = "Turn your browser homepage into a smart control room. BestNav is a self-hosted NAS dashboard with seven UI templates, smart bookmark groups, system and service health monitoring, network traffic stats, aggregate search and a productivity toolbox. Your data stays 100% local and is never uploaded. Requires DockerEngine installed and enabled from the TOS App Center."
+release_note = "2.5.0 initial release: adds the seventh Minimal Mist template, 3,100+ matched icons, live config sync and sign-in retention."
+important = "Install and enable DockerEngine from the TOS App Center first. Default port is 10788; data is stored in /Volume1/DockerAppData/bestnav/data."
+
+[nb-no]
+name = "BestNav Dashboard"
+auth = "Whale Studio"
+descript = "Turn your browser homepage into a smart control room. BestNav is a self-hosted NAS dashboard with seven UI templates, smart bookmark groups, system and service health monitoring, network traffic stats, aggregate search and a productivity toolbox. Your data stays 100% local and is never uploaded. Requires DockerEngine installed and enabled from the TOS App Center."
+release_note = "2.5.0 initial release: adds the seventh Minimal Mist template, 3,100+ matched icons, live config sync and sign-in retention."
+important = "Install and enable DockerEngine from the TOS App Center first. Default port is 10788; data is stored in /Volume1/DockerAppData/bestnav/data."
+
+[sv-se]
+name = "BestNav Dashboard"
+auth = "Whale Studio"
+descript = "Turn your browser homepage into a smart control room. BestNav is a self-hosted NAS dashboard with seven UI templates, smart bookmark groups, system and service health monitoring, network traffic stats, aggregate search and a productivity toolbox. Your data stays 100% local and is never uploaded. Requires DockerEngine installed and enabled from the TOS App Center."
+release_note = "2.5.0 initial release: adds the seventh Minimal Mist template, 3,100+ matched icons, live config sync and sign-in retention."
+important = "Install and enable DockerEngine from the TOS App Center first. Default port is 10788; data is stored in /Volume1/DockerAppData/bestnav/data."
+
+[el-gr]
+name = "BestNav Dashboard"
+auth = "Whale Studio"
+descript = "Turn your browser homepage into a smart control room. BestNav is a self-hosted NAS dashboard with seven UI templates, smart bookmark groups, system and service health monitoring, network traffic stats, aggregate search and a productivity toolbox. Your data stays 100% local and is never uploaded. Requires DockerEngine installed and enabled from the TOS App Center."
+release_note = "2.5.0 initial release: adds the seventh Minimal Mist template, 3,100+ matched icons, live config sync and sign-in retention."
+important = "Install and enable DockerEngine from the TOS App Center first. Default port is 10788; data is stored in /Volume1/DockerAppData/bestnav/data."
+
+[ro-ro]
+name = "BestNav Dashboard"
+auth = "Whale Studio"
+descript = "Turn your browser homepage into a smart control room. BestNav is a self-hosted NAS dashboard with seven UI templates, smart bookmark groups, system and service health monitoring, network traffic stats, aggregate search and a productivity toolbox. Your data stays 100% local and is never uploaded. Requires DockerEngine installed and enabled from the TOS App Center."
+release_note = "2.5.0 initial release: adds the seventh Minimal Mist template, 3,100+ matched icons, live config sync and sign-in retention."
+important = "Install and enable DockerEngine from the TOS App Center first. Default port is 10788; data is stored in /Volume1/DockerAppData/bestnav/data."
+
+[th-th]
+name = "BestNav Dashboard"
+auth = "Whale Studio"
+descript = "Turn your browser homepage into a smart control room. BestNav is a self-hosted NAS dashboard with seven UI templates, smart bookmark groups, system and service health monitoring, network traffic stats, aggregate search and a productivity toolbox. Your data stays 100% local and is never uploaded. Requires DockerEngine installed and enabled from the TOS App Center."
+release_note = "2.5.0 initial release: adds the seventh Minimal Mist template, 3,100+ matched icons, live config sync and sign-in retention."
+important = "Install and enable DockerEngine from the TOS App Center first. Default port is 10788; data is stored in /Volume1/DockerAppData/bestnav/data."
+
+[vi-vn]
+name = "BestNav Dashboard"
+auth = "Whale Studio"
+descript = "Turn your browser homepage into a smart control room. BestNav is a self-hosted NAS dashboard with seven UI templates, smart bookmark groups, system and service health monitoring, network traffic stats, aggregate search and a productivity toolbox. Your data stays 100% local and is never uploaded. Requires DockerEngine installed and enabled from the TOS App Center."
+release_note = "2.5.0 initial release: adds the seventh Minimal Mist template, 3,100+ matched icons, live config sync and sign-in retention."
+important = "Install and enable DockerEngine from the TOS App Center first. Default port is 10788; data is stored in /Volume1/DockerAppData/bestnav/data."
+
+[id-id]
+name = "BestNav Dashboard"
+auth = "Whale Studio"
+descript = "Turn your browser homepage into a smart control room. BestNav is a self-hosted NAS dashboard with seven UI templates, smart bookmark groups, system and service health monitoring, network traffic stats, aggregate search and a productivity toolbox. Your data stays 100% local and is never uploaded. Requires DockerEngine installed and enabled from the TOS App Center."
+release_note = "2.5.0 initial release: adds the seventh Minimal Mist template, 3,100+ matched icons, live config sync and sign-in retention."
+important = "Install and enable DockerEngine from the TOS App Center first. Default port is 10788; data is stored in /Volume1/DockerAppData/bestnav/data."
+
+[ar-sa]
+name = "BestNav Dashboard"
+auth = "Whale Studio"
+descript = "Turn your browser homepage into a smart control room. BestNav is a self-hosted NAS dashboard with seven UI templates, smart bookmark groups, system and service health monitoring, network traffic stats, aggregate search and a productivity toolbox. Your data stays 100% local and is never uploaded. Requires DockerEngine installed and enabled from the TOS App Center."
+release_note = "2.5.0 initial release: adds the seventh Minimal Mist template, 3,100+ matched icons, live config sync and sign-in retention."
+important = "Install and enable DockerEngine from the TOS App Center first. Default port is 10788; data is stored in /Volume1/DockerAppData/bestnav/data."
+
+[he-il]
+name = "BestNav Dashboard"
+auth = "Whale Studio"
+descript = "Turn your browser homepage into a smart control room. BestNav is a self-hosted NAS dashboard with seven UI templates, smart bookmark groups, system and service health monitoring, network traffic stats, aggregate search and a productivity toolbox. Your data stays 100% local and is never uploaded. Requires DockerEngine installed and enabled from the TOS App Center."
+release_note = "2.5.0 initial release: adds the seventh Minimal Mist template, 3,100+ matched icons, live config sync and sign-in retention."
+important = "Install and enable DockerEngine from the TOS App Center first. Default port is 10788; data is stored in /Volume1/DockerAppData/bestnav/data."
